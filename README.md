@@ -1,4 +1,4 @@
-# ai-linux-assistant
+# AI-Linux-Assistant
 
 A context-aware AI assistant for Linux system administration. You ask questions
 in plain English ("why is my disk almost full?"), it collects **real** data from
